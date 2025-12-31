@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio RIFQI</title>
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS for modern styling -->
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #000000 0%, #264653 100%);
+            color: #fff;
+            min-height: 100vh;
+        }
+        .hero-section {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 50px;
+            margin: 50px 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        .profile-img {
+            width: 140px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #fff;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .skill-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+        .skill-icon {
+            font-size: 3rem;
+            color: #ffd700;
+            margin-bottom: 15px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.2);
+            margin-top: 50px;
+        }
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 30px;
+            }
+            .profile-img {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="row justify-content-center">
+            <div class="col-lg-8 hero-section text-center">
+                <img src="Foto.jpg" alt="Foto Profil RIFQI" class="profile-img mb-4">
+                <h1 class="display-4 fw-bold">RIFQI</h1>
+                <p class="lead">Creative Professional | Expert in Design, Technology, and Coordination</p>
+                <p>Hi! I'm RIFQI, a versatile individual passionate about creative design, technical support, and digital media. Explore my skills below!</p>
+                <a href="#skills" class="btn btn-light btn-lg mt-3">Explore My Skills</a>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div id="skills" class="row justify-content-center mt-5">
+            <div class="col-12 text-center mb-4">
+                <h2 class="display-5 fw-bold">My Skills</h2>
+                <p class="lead">Here are some of my personal sub-expertise areas</p>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="skill-card text-center">
+                    <div class="skill-icon">🎨</div>
+                    <h5>Creative Design</h5>
+                    <p>Developing innovative and visually stunning designs for various projects, focusing on aesthetics and user experience.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="skill-card text-center">
+                    <div class="skill-icon">🖥️</div>
+                    <h5>Computer Technician</h5>
+                    <p>Providing maintenance, troubleshooting, and repair services for computers to ensure optimal performance.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="skill-card text-center">
+                    <div class="skill-icon">💻</div>
+                    <h5>Laptop Technician</h5>
+                    <p>Specializing in laptop repairs, upgrades, and diagnostics to keep devices running smoothly.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="skill-card text-center">
+                    <div class="skill-icon">📋</div>
+                    <h5>Checking Coordinator</h5>
+                    <p>Coordinating quality checks, inspections, and verifications to maintain high standards in projects.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="skill-card text-center">
+                    <div class="skill-icon">🌐</div>
+                    <h5>Front End Design</h5>
+                    <p>Creating responsive and interactive front-end interfaces using HTML, CSS, and JavaScript frameworks.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="skill-card text-center">
+                    <div class="skill-icon">📱</div>
+                    <h5>Intermediate Editing Video and Picture from Android</h5>
+                    <p>Editing videos and photos on Android devices, applying effects, filters, and basic enhancements for content creation.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 RIFQI. All rights reserved. | <a href="#" class="text-light">Contact Me</a></p>
+    </footer>
+
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
